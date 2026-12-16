@@ -1,0 +1,45 @@
+{
+  "packageFormatVersion": 1,
+  "id": "feishu.docs",
+  "mappingVersion": "feishu-docs-1",
+  "contentTypes": [
+    "text/plain"
+  ],
+  "authentication": "host-account",
+  "networkOrigins": [
+    "https://open.feishu.cn"
+  ],
+  "account": {
+    "methods": [
+      {
+        "id": "feishu-oauth",
+        "kind": "oauth2",
+        "label": "Feishu account",
+        "authorizationEndpoint": "https://open.feishu.cn/open-apis/authen/v1/authorize",
+        "tokenEndpoint": "https://open.feishu.cn/open-apis/authen/v2/oauth/token",
+        "scopes": [
+          "docx:document:readonly",
+          "docx:document"
+        ],
+        "tokenRequestEncoding": "form",
+        "clientAuthentication": "none",
+        "pkce": "S256",
+        "clientConfiguration": "user-application"
+      }
+    ]
+  },
+  "packageVersion": "0.0.0-preview.1",
+  "hostAPIVersion": "1",
+  "capabilities": [
+    "sync"
+  ],
+  "displayName": "Feishu Docs",
+  "description": "Bidirectional file synchronization with Feishu Cloud Docs.",
+  "entryPoint": "integration.js",
+  "files": {
+    "integration.js": {
+      "size": 80140,
+      "sha256": "4ca2e5297180016faba6f7f36f20f38c5d8682e35d2cbf356074ae8a906eb485"
+    }
+  }
+}

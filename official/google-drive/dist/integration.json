@@ -1,0 +1,46 @@
+{
+  "packageFormatVersion": 1,
+  "id": "google.driveFiles",
+  "mappingVersion": "google-drive-1",
+  "contentTypes": [
+    "text/plain"
+  ],
+  "authentication": "host-account",
+  "networkOrigins": [
+    "https://accounts.google.com",
+    "https://oauth2.googleapis.com",
+    "https://www.googleapis.com"
+  ],
+  "account": {
+    "methods": [
+      {
+        "id": "google-oauth",
+        "kind": "oauth2",
+        "label": "Google account",
+        "authorizationEndpoint": "https://accounts.google.com/o/oauth2/v2/auth",
+        "tokenEndpoint": "https://oauth2.googleapis.com/token",
+        "scopes": [
+          "https://www.googleapis.com/auth/drive.file"
+        ],
+        "tokenRequestEncoding": "form",
+        "clientAuthentication": "none",
+        "pkce": "S256",
+        "clientConfiguration": "user-application"
+      }
+    ]
+  },
+  "packageVersion": "0.0.0-preview.1",
+  "hostAPIVersion": "1",
+  "capabilities": [
+    "sync"
+  ],
+  "displayName": "Google Drive",
+  "description": "Bidirectional native-file synchronization with Google Drive.",
+  "entryPoint": "integration.js",
+  "files": {
+    "integration.js": {
+      "size": 80127,
+      "sha256": "0f445ea8d14f73722ef1a671e18319ccbc3b2c38046c6067d048638f828475b1"
+    }
+  }
+}

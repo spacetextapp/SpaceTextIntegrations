@@ -1,0 +1,46 @@
+{
+  "packageFormatVersion": 1,
+  "id": "google.docs",
+  "mappingVersion": "google-docs-publish-1",
+  "contentTypes": [
+    "text/plain"
+  ],
+  "authentication": "host-account",
+  "networkOrigins": [
+    "https://accounts.google.com",
+    "https://oauth2.googleapis.com",
+    "https://docs.googleapis.com"
+  ],
+  "account": {
+    "methods": [
+      {
+        "id": "google-oauth",
+        "kind": "oauth2",
+        "label": "Google account",
+        "authorizationEndpoint": "https://accounts.google.com/o/oauth2/v2/auth",
+        "tokenEndpoint": "https://oauth2.googleapis.com/token",
+        "scopes": [
+          "https://www.googleapis.com/auth/documents"
+        ],
+        "tokenRequestEncoding": "form",
+        "clientAuthentication": "none",
+        "pkce": "S256",
+        "clientConfiguration": "user-application"
+      }
+    ]
+  },
+  "packageVersion": "0.0.0-preview.1",
+  "hostAPIVersion": "1",
+  "capabilities": [
+    "publish"
+  ],
+  "displayName": "Google Docs",
+  "description": "One-way publication of Space snapshots to Google Docs.",
+  "entryPoint": "integration.js",
+  "files": {
+    "integration.js": {
+      "size": 68232,
+      "sha256": "1f4f143b666315061aee75d1b914e81fb6f4b90c974a6ba220dc68e5d9d66be1"
+    }
+  }
+}
