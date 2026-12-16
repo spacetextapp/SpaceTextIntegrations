@@ -1,6 +1,6 @@
 {
   "packageFormatVersion": 1,
-  "id": "google.driveFiles",
+  "id": "google.drive-files",
   "mappingVersion": "google-drive-1",
   "contentTypes": [
     "text/plain"
@@ -39,8 +39,8 @@
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 80127,
-      "sha256": "0f445ea8d14f73722ef1a671e18319ccbc3b2c38046c6067d048638f828475b1"
+      "size": 80128,
+      "sha256": "eb419d63e74d2e6ef25664b83d4d84d3b2e30af9e0f6cc17e9a2493b8eeed696"
     }
   }
 }

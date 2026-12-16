@@ -25,9 +25,9 @@ const packages = [
     maintainer: "Space Text",
   },
   {
-    id: "google.driveFiles",
+    id: "google.drive-files",
     directory: "official/google-drive",
-    artifact: "google.driveFiles-0.0.0-preview.1.spaceintegration.zip",
+    artifact: "google.drive-files-0.0.0-preview.1.spaceintegration.zip",
     maintainer: "Space Text",
   },
 ];

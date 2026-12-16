@@ -10,7 +10,7 @@ Official integrations are never installed by default. A user must open Settings,
 | --- | --- | --- | --- |
 | [Feishu Docs](official/feishu-docs) | `feishu.docs` | Two-way sync | Approved text snapshots in Feishu Cloud Docs |
 | [Google Docs](official/google-docs) | `google.docs` | One-way publish | Approved text snapshots to Google Docs |
-| [Google Drive](official/google-drive) | `google.driveFiles` | Two-way sync | Approved native-file media content |
+| [Google Drive](official/google-drive) | `google.drive-files` | Two-way sync | Approved native-file media content |
 
 Each package directory contains the TypeScript source, the deterministic `dist` bundle, and the `.spaceintegration.zip` artifact referenced by `catalog/catalog.json`. Source and artifacts are currently preview version `0.0.0-preview.1`.
 
