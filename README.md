@@ -12,7 +12,7 @@ Official integrations are never installed by default. A user must open Settings,
 | [Google Docs](official/google-docs) | `google.docs` | One-way publish | Approved text snapshots to Google Docs |
 | [Google Drive](official/google-drive) | `google.drive-files` | Two-way sync | Approved native-file media content |
 
-Each package directory contains the TypeScript source, the deterministic `dist` bundle, and the `.spaceintegration.zip` artifact referenced by `catalog/catalog.json`. Source and artifacts are currently preview version `0.0.0-preview.1`.
+Each package directory contains the TypeScript source, the deterministic `dist` bundle, and the `.spaceintegration.zip` artifact referenced by `catalog/catalog.json`. Source and artifacts are currently preview version `0.0.1-preview.1`.
 
 ## Trust model
 
@@ -42,4 +42,4 @@ The catalog script hashes the exact committed archives and signs for 30 days. Re
 
 ## Current preview limits
 
-The Feishu and Google adapters cover approved text or native-file content. They do not yet map all rich formatting, comments, permissions, tables, or folder structures. OAuth uses the host-managed browser flow, PKCE S256, and user-provided application credentials. Real-platform conditional writes and account connection acceptance must be completed before promoting these packages beyond preview.
+The Feishu and Google adapters cover approved text or native-file content. They do not yet map all rich formatting, comments, permissions, tables, or folder structures. OAuth is managed by the Space Text host with PKCE S256 for Google and device registration for Feishu. Real-platform conditional writes and account connection acceptance must be completed before promoting these packages beyond preview.

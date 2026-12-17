@@ -25,7 +25,7 @@
       }
     ]
   },
-  "packageVersion": "0.0.0-preview.1",
+  "packageVersion": "0.0.1-preview.1",
   "hostAPIVersion": "1",
   "capabilities": [
     "sync"
@@ -35,8 +35,8 @@
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 81216,
-      "sha256": "0ba55a007717efbfecc3bac9c9f7d43a6d4cc296c173c3a57a56ef6f8d8acefb"
+      "size": 81249,
+      "sha256": "79873eb7343d95f253a6b58b7b442c54ae19580df533acefad7045d23733160a"
     }
   }
 }
