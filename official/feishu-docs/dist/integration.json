@@ -13,18 +13,15 @@
     "methods": [
       {
         "id": "feishu-oauth",
-        "kind": "oauth2",
+        "kind": "host-platform",
         "label": "Feishu account",
-        "authorizationEndpoint": "https://open.feishu.cn/open-apis/authen/v1/authorize",
-        "tokenEndpoint": "https://open.feishu.cn/open-apis/authen/v2/oauth/token",
         "scopes": [
-          "docx:document:readonly",
-          "docx:document"
+          "docx:document:create",
+          "docx:document:write_only",
+          "docx:document:readonly"
         ],
-        "tokenRequestEncoding": "form",
-        "clientAuthentication": "none",
-        "pkce": "S256",
-        "clientConfiguration": "user-application"
+        "provider": "feishu",
+        "flow": "device-registration"
       }
     ]
   },
@@ -38,8 +35,8 @@
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 80140,
-      "sha256": "4ca2e5297180016faba6f7f36f20f38c5d8682e35d2cbf356074ae8a906eb485"
+      "size": 81216,
+      "sha256": "0ba55a007717efbfecc3bac9c9f7d43a6d4cc296c173c3a57a56ef6f8d8acefb"
     }
   }
 }

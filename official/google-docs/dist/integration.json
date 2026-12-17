@@ -7,25 +7,19 @@
   ],
   "authentication": "host-account",
   "networkOrigins": [
-    "https://accounts.google.com",
-    "https://oauth2.googleapis.com",
     "https://docs.googleapis.com"
   ],
   "account": {
     "methods": [
       {
         "id": "google-oauth",
-        "kind": "oauth2",
+        "kind": "host-platform",
         "label": "Google account",
-        "authorizationEndpoint": "https://accounts.google.com/o/oauth2/v2/auth",
-        "tokenEndpoint": "https://oauth2.googleapis.com/token",
+        "provider": "google",
+        "flow": "browser-pkce",
         "scopes": [
           "https://www.googleapis.com/auth/documents"
-        ],
-        "tokenRequestEncoding": "form",
-        "clientAuthentication": "none",
-        "pkce": "S256",
-        "clientConfiguration": "user-application"
+        ]
       }
     ]
   },
@@ -39,8 +33,8 @@
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 68232,
-      "sha256": "1f4f143b666315061aee75d1b914e81fb6f4b90c974a6ba220dc68e5d9d66be1"
+      "size": 69232,
+      "sha256": "c8c70bdb74abd4e4d8d3ee851244f96bacc0b9ee36c806a949c35ae41cf5250a"
     }
   }
 }
