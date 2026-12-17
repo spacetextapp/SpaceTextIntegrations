@@ -68,7 +68,7 @@ const issuedAt = Math.floor(Date.now() / 1000);
 const payload = Buffer.from(JSON.stringify({
   formatVersion: 1,
   catalogID: "spacetext-official-integrations-v1",
-  version: 1,
+  version: 2,
   issuedAt,
   expiresAt: issuedAt + 30 * 24 * 60 * 60,
   entries,
