@@ -15,19 +15,19 @@ const packages = [
   {
     id: "feishu.docs",
     directory: "official/feishu-docs",
-    artifact: "feishu.docs-0.0.1-preview.1.spaceintegration.zip",
+    artifact: "feishu.docs-0.0.2-preview.1.spaceintegration.zip",
     maintainer: "Space Text",
   },
   {
     id: "google.docs",
     directory: "official/google-docs",
-    artifact: "google.docs-0.0.1-preview.1.spaceintegration.zip",
+    artifact: "google.docs-0.0.2-preview.1.spaceintegration.zip",
     maintainer: "Space Text",
   },
   {
     id: "google.drive-files",
     directory: "official/google-drive",
-    artifact: "google.drive-files-0.0.1-preview.1.spaceintegration.zip",
+    artifact: "google.drive-files-0.0.2-preview.1.spaceintegration.zip",
     maintainer: "Space Text",
   },
 ];
@@ -68,7 +68,7 @@ const issuedAt = Math.floor(Date.now() / 1000);
 const payload = Buffer.from(JSON.stringify({
   formatVersion: 1,
   catalogID: "spacetext-official-integrations-v1",
-  version: 3,
+  version: 4,
   issuedAt,
   expiresAt: issuedAt + 30 * 24 * 60 * 60,
   entries,

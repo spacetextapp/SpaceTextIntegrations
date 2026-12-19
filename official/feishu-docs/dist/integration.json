@@ -9,6 +9,17 @@
   "networkOrigins": [
     "https://open.feishu.cn"
   ],
+  "configuration": {
+    "fields": [
+      {
+        "id": "target",
+        "role": "location",
+        "label": "Existing Feishu document",
+        "required": true,
+        "kind": "location"
+      }
+    ]
+  },
   "account": {
     "methods": [
       {
@@ -25,18 +36,23 @@
       }
     ]
   },
-  "packageVersion": "0.0.1-preview.1",
+  "packageVersion": "0.0.2-preview.1",
   "hostAPIVersion": "1",
   "capabilities": [
     "sync"
+  ],
+  "providers": [
+    "configuration.validate",
+    "locations.query",
+    "remote.read"
   ],
   "displayName": "Feishu Docs",
   "description": "Bidirectional file synchronization with Feishu Cloud Docs.",
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 81249,
-      "sha256": "79873eb7343d95f253a6b58b7b442c54ae19580df533acefad7045d23733160a"
+      "size": 85039,
+      "sha256": "ac801eefd6c4eba0f68206f4d567802d4222d466b042bf29fd590bbd7359ca57"
     }
   }
 }

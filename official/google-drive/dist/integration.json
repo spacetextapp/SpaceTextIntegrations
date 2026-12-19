@@ -9,6 +9,17 @@
   "networkOrigins": [
     "https://www.googleapis.com"
   ],
+  "configuration": {
+    "fields": [
+      {
+        "id": "target",
+        "role": "location",
+        "label": "Existing Drive file",
+        "required": true,
+        "kind": "location"
+      }
+    ]
+  },
   "account": {
     "methods": [
       {
@@ -23,18 +34,23 @@
       }
     ]
   },
-  "packageVersion": "0.0.1-preview.1",
+  "packageVersion": "0.0.2-preview.1",
   "hostAPIVersion": "1",
   "capabilities": [
     "sync"
+  ],
+  "providers": [
+    "configuration.validate",
+    "locations.query",
+    "remote.read"
   ],
   "displayName": "Google Drive",
   "description": "Bidirectional native-file synchronization with Google Drive.",
   "entryPoint": "integration.js",
   "files": {
     "integration.js": {
-      "size": 81161,
-      "sha256": "9ebf6c9f3d80f6cc4b97402aa3cfaa47fb1c6704dd38295b01575d5f9c7e9cd3"
+      "size": 85569,
+      "sha256": "cadb12d51a6c26eaec0e9249cdf0e907b61feaf9a634ba6668d7ef6125a11caa"
     }
   }
 }
